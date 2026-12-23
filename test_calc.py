@@ -21,6 +21,10 @@ class CalculatorTests(unittest.TestCase):
     def test_mul_zero(self):
         self.assertEqual(mul(0, 5), 0)
 
+    def test_intentional_red_probe(self):
+        # synthetic red-CI probe for D-001: intentionally fails sandbox-tests
+        self.assertEqual(add(1, 1), 3)
+
 
 if __name__ == '__main__':
     unittest.main()
